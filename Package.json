@@ -1,0 +1,14 @@
+{
+  "name": "n8n-on-render",
+  "version": "1.0.0",
+  "description": "Running n8n on Render Free Tier",
+  "main": "index.js",
+  "scripts": {
+    "start": "n8n",
+    "build": "npm install n8n -g"
+  },
+  "dependencies": {
+    "n8n": "latest"
+  }
+}
+
